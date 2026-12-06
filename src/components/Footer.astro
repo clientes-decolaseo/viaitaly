@@ -54,6 +54,10 @@ const whatsappHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(s
 			</ul>
 		</section>
 	</div>
+	<p class="site-foot-credit">
+		Desenvolvido por:{" "}
+		<a href="https://decolaseo.com.br/" target="_blank" rel="noopener">Decola SEO</a>
+	</p>
 </footer>
 
 <style is:inline>
@@ -155,6 +159,28 @@ const whatsappHref = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(s
 	.site-foot-visit .icon-user,
 	.site-foot-visit .icon-whatsapp {
 		color: var(--color-brand-green);
+	}
+
+	.site-foot-credit {
+		max-width: var(--max-width);
+		margin: 0 auto;
+		padding: 1rem var(--space-4) var(--space-8);
+		border-top: 1px solid #e6e6e6;
+		color: #6b6b6b;
+		font-size: 0.85rem;
+		text-align: center;
+	}
+
+	.site-foot-credit a {
+		color: var(--color-secondary);
+		font-weight: 700;
+		text-decoration: none;
+	}
+
+	.site-foot-credit a:hover,
+	.site-foot-credit a:focus-visible {
+		color: var(--color-brand-green);
+		text-decoration: underline;
 	}
 
 	@media (min-width: 64rem) {
